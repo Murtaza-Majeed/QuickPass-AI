@@ -2,6 +2,12 @@
 
 QuickPass AI is an intelligent certification prep app built with SwiftUI. It provides AI-powered tutoring for various certification exams, starting with DMV driver's license tests.
 
+## About
+
+QuickPass AI is designed to help users prepare for certification exams through personalized AI-powered learning experiences. The app offers interactive study sessions, practice quizzes, and an intelligent coaching system that adapts to each user's learning progress.
+
+**Developers:** Murtaza Majeed & Juan Pablo
+
 ## Features
 
 ### 🏠 Home Dashboard
